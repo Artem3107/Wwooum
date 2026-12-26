@@ -4,7 +4,7 @@ getgenv().Abysall_LoadedAddons = {} -- Защита от дублировани�
 
 local MY_INFO_URL = "https://raw.githubusercontent.com/Artem3107/Wwooum/refs/heads/main/MyInfo.luau"
 local MY_ENV_URL  = "https://raw.githubusercontent.com/Artem3107/Wwooum/refs/heads/main/BetterEnvironment.luau"
-local MAIN_URL    = "https://raw.githubusercontent.com/therealcookiemonsterof1966/AbysallContinued/main/Games/Doors/Main.luau"
+local MAIN_URL    = "https://raw.githubusercontent.com/coolcookiebusiness/AbysallHubContinued/main/Games/Doors/Main.luau"
 
 -- ==========================================
 -- 0. ПАТЧЕР Main.luau
